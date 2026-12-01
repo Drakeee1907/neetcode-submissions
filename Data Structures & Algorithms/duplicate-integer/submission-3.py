@@ -1,0 +1,7 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        for i in range(0,len(nums)):
+            if nums[i] in nums[0:i]:
+                return True
+        return False
+#return len(nums) != len(set(nums))
